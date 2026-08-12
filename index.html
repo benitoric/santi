@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Mi Rendimiento · Rugby</title>
+  <meta name="description" content="Registro personal de partidos y testeos físicos de rugby." />
+  <meta name="theme-color" content="#0b3d2c" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="icon.svg" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="app-header__text">
+      <h1>Mi Rendimiento</h1>
+      <p id="profile-line" class="app-header__sub"></p>
+    </div>
+  </header>
+
+  <nav class="tabs" aria-label="Secciones">
+    <button class="tab" data-view="resumen" aria-current="page">Resumen</button>
+    <button class="tab" data-view="partidos">Partidos</button>
+    <button class="tab" data-view="testeos">Testeos</button>
+    <button class="tab" data-view="datos">Datos</button>
+  </nav>
+
+  <main id="view" class="view"></main>
+
+  <dialog id="dialog" class="dialog">
+    <form id="dialog-form" method="dialog"></form>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
